@@ -1,4 +1,4 @@
-mkdir folder for repo
+create folder for repo
 
 download repo into folder
 
